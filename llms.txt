@@ -26,6 +26,7 @@
 - [Top Rated HVAC Contractor Fl Tampa](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/top-rated-hvac-contractor-fl-tampa/): Top Rated HVAC Contractor Fl Tampa, get help planning residential HVAC service in Tampa, FL. Call Bill & Sons Air Comfort HVAC to discuss your home.
 
 ## Newsroom
+- [Tampa Homeowners Have New HVAC Maintenance Information From Bill & Sons](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/news/2026-12-08-tampa-homeowners-have-new-hvac-maintenance/): Bill & Sons Air Comfort HVAC has published a residential HVAC maintenance guide, along with a YouTube video, podcast episode and SoundCloud audio. (2026-12-08)
 - [Bill & Sons Air Comfort HVAC Publishes Guide to HVAC Installation Tampa](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/news/2026-11-24-bill-sons-air-comfort-hvac-publishes-guide-to-hvac/): Bill & Sons Air Comfort HVAC published a guide to residential HVAC installation, with companion video, podcast and audio content. (2026-11-24)
 - [Bill & Sons Air Comfort HVAC Publishes Guide to HVAC Repair Tampa](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/news/2026-11-17-bill-sons-air-comfort-hvac-publishes-guide-to-hvac/): Bill & Sons Air Comfort HVAC published a guide to HVAC Repair Tampa, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-17)
 - [Bill & Sons Air Comfort HVAC Publishes Tampa Residential HVAC Guide](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/news/2026-11-13-bill-sons-air-comfort-hvac-publishes-tampa/): Bill & Sons Air Comfort HVAC has published a Tampa residential HVAC guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-13)
@@ -40,4 +41,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/news/rss.xml)
-- [Main resource site](https://bill-sons-air-comfort-tampa.localbusinesses1.chatgpt.site/news/2026-11-23-tampa-hvac-contractor-releases-replacement-guide-video-and/)
+- [Main resource site](https://bill-sons-air-comfort-tampa.localbusinesses1.chatgpt.site/hvac-maintenance-tampa/)

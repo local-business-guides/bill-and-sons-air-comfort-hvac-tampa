@@ -47,4 +47,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/bill-and-sons-air-comfort-hvac-tampa/news/rss.xml)
-- [Main resource site](https://bill-sons-air-comfort-tampa.localbusinesses1.chatgpt.site/news/2026-12-09-tampa-homeowners-get-a-new-guide-for-finding-residential)
+- [Main resource site](https://bill-sons-air-comfort-tampa.localbusinesses1.chatgpt.site)
